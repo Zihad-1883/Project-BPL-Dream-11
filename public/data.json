@@ -1,0 +1,83 @@
+[
+  {
+    "player_name": "Virat Kohli",
+    "player_type": "Batsman",
+    "player_country": "India",
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm medium",
+    "price": 2000000,
+    "image" : "https://i.ibb.co.com/TMCpxkhs/Virat-Kohli-in-PMO-New-Delhi.jpg"
+  },
+  {
+    "player_name": "Ben Stokes",
+    "player_type": "All-rounder",
+    "player_country": "England",
+    "batting_style": "Left-handed",
+    "bowling_style": "Right-arm fast-medium",
+    "price": 1850000,
+    "image" : "https://i.ibb.co.com/JjVrGFWL/Ben-Stokes-230223-1200.jpg"
+  },
+  {
+    "player_name": "Rashid Khan",
+    "player_type": "Bowler",
+    "player_country": "Afghanistan",
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm leg spin",
+    "price": 1500000,
+    "image" : "https://i.ibb.co.com/1NxTmNb/65748.webp"
+  },
+  {
+    "player_name": "Jos Buttler",
+    "player_type": "Wicket-keeper",
+    "player_country": "England",
+    "batting_style": "Right-handed",
+    "bowling_style": "-",
+    "price": 1600000,
+    "image" : "https://i.ibb.co.com/B27xcS2x/images-q-tbn-ANd9-Gc-Qzrhcb-CRfw1t6so-S3-X5-X3-TOUgahv-Iftq-Z4g-s.jpg"
+  },
+  {
+    "player_name": "Babar Azam",
+    "player_type": "Batsman",
+    "player_country": "Pakistan",
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm off break",
+    "price": 1750000,
+    "image" : "https://i.ibb.co.com/sJNhftPv/images-q-tbn-ANd9-Gc-QIDXO6-Wxh-Mo-Rjnlh-Px-OJu-TV1dw2-X7dm2-O4r-Q-s.jpg"
+  },
+  {
+    "player_name": "Andre Russell",
+    "player_type": "All-rounder",
+    "player_country": "West Indies",
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm fast",
+    "price": 1400000,
+    "image" : "https://i.ibb.co.com/1tLz7F07/images-q-tbn-ANd9-Gc-T7dei-Nmf-AMZl-Hfx-M2r-IC-YWy2-XQv-J6roqe-Xg-s.jpg"
+  },
+  {
+    "player_name": "Kane Williamson",
+    "player_type": "Batsman",
+    "player_country": "New Zealand",
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm off break",
+    "price": 1550000,
+    "image" : "https://i.ibb.co.com/LfZ8nPZ/images-q-tbn-ANd9-Gc-TNf-NJq-Vf-tqk-VOJO6-L6q0n-Xz105-DIm-T4o6-Rw-s.jpg"
+  },
+  {
+    "player_name": "Trent Boult",
+    "player_type": "Bowler",
+    "player_country": "New Zealand",
+    "batting_style": "Right-handed",
+    "bowling_style": "Left-arm fast-medium",
+    "price": 1300000,
+    "image" : "https://i.ibb.co.com/xtZ8brQB/1164-camedia.png"
+  },
+  {
+    "player_name": "Shakib Al Hasan",
+    "player_type": "All-rounder",
+    "player_country": "Bangladesh",
+    "batting_style": "Left-handed",
+    "bowling_style": "Left-arm orthodox",
+    "price": 1450000,
+    "image" : "https://i.ibb.co.com/Kcw2MQwg/11.png"
+  }
+]
